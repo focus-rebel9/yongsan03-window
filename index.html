@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#050506">
+<title>12월 어느 비오는 날</title>
+<meta name="claude:search" content="비 오는 크리스마스이브 저녁, 마을버스 용산03 창가 좌석에서 바라본 거리를 three.js로 만든 감상용 장면. 습기 찬 유리와 빗줄기 너머로 가게, 차, 버스, 오토바이, 우산 쓴 사람들이 끝없이 지나간다. 누르면 버스에 타고 소리가 시작된다. Rainy night bus window ambience, Seoul.">
+<style>
+  html,body{margin:0;height:100%;background:#050506;overflow:hidden}
+  canvas{touch-action:none;position:fixed;inset:0;width:100%;height:100%;display:block}
+  #intro{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;gap:0;border:0;padding:24px;background:transparent;color:#d9cfc0;font-family:"Gowun Batang","Nanum Myeongjo",serif;text-align:center;cursor:pointer;transition:opacity 2.4s ease;width:100%}
+  #intro .day{font-size:clamp(15px,1.5vw,19px);color:#9c9384;letter-spacing:.02em}
+  #intro .title{font-size:clamp(31px,6.2vw,84px);line-height:1.3;margin:.16em 0 .2em;color:#efe4d0;word-break:keep-all;text-wrap:balance}
+  #intro .way{font-size:clamp(15px,1.6vw,20px);line-height:1.9;color:#b9ae9c}
+  #intro .go{margin-top:clamp(40px,8vh,84px);font-size:clamp(15px,1.4vw,18px);color:#e2b472;padding:.5em .2em;border-bottom:1px solid #e2b47255}
+  #intro[data-state=loading] .go{color:#7d7568;border-color:transparent}
+  #intro:focus-visible{outline:none} #intro:focus-visible .go{outline:2px solid #e2b472;outline-offset:6px}
+  #intro.gone{opacity:0;pointer-events:none}
+  #credit{position:fixed;left:0;right:0;bottom:max(18px,env(safe-area-inset-bottom));margin:0 auto;padding:0 20px;max-width:62em;text-align:center;font:13px/1.7 "Gowun Batang",serif;color:#7d7568;transition:opacity 1.6s;word-break:keep-all}
+  #credit a{color:#9c9384;text-underline-offset:3px} #credit a:hover{color:#e2b472} #credit.gone{opacity:0;pointer-events:none}
+  #tools{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));display:flex;gap:6px;opacity:0;transition:opacity .6s}
+  #tools.show,#tools:focus-within{opacity:1}
+  #tools button{background:#0b0b0cb0;color:#cfc5b4;border:0;border-radius:6px;padding:11px 14px;font:15px "Gowun Batang",serif;cursor:pointer;white-space:nowrap}
+  #tools button:hover{color:#fff} #tools button:focus-visible{outline:2px solid #e2b472}
+  [hidden]{display:none!important}
+</style>
+</head>
+<body>
+<canvas id="c" aria-label="비 오는 저녁, 버스 창가에서 바라본 도로"></canvas>
+<button id="intro" data-state="loading">
+  <span class="day">마을버스 용산03</span>
+  <span class="title">12월 어느 비오는 날</span>
+  <span class="way">디지텍고등학교앞에서 녹사평역 방면</span>
+  <span class="go">버스가 오고 있습니다</span>
+</button>
+<p id="credit">실제 버스 녹음을 잘라 썼습니다.
+<a href="https://freesound.org/s/165113/" target="_blank" rel="noopener">Bus Ambiance: Rainy Day 1</a> (ultradust, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>),
+<a href="https://freesound.org/s/30470/" target="_blank" rel="noopener">Ambience City Bus 13</a> (tweeterdj, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>),
+<a href="https://freesound.org/s/885708/" target="_blank" rel="noopener">Sindang Station - Exit Gates and Refused Card</a> (kasparbossers, CC BY 4.0),
+<a href="https://freesound.org/s/396811/" target="_blank" rel="noopener">Bus doors open-close</a> (Jedo, CC0)</p>
+<div id="tools" hidden><button id="snd">소리 끄기</button><button id="full">전체 화면</button></div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
