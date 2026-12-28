@@ -2,7 +2,8 @@
 
 비 오는 크리스마스이브 저녁, 퇴근길 용산03 왼쪽 창가에서 바라본 도로를 기록한 웹 작품.
 
-- 바로 보기: `dist/index.html`을 크롬이나 엣지로 연다 (한 장짜리 파일, 인터넷 불필요)
+- 바로 보기: https://focus-rebel9.github.io/yongsan03-window/ (크롬이나 엣지)
+- 인터넷 없이 보기: `npm run build` 후 `dist/index.html`을 연다 (한 장짜리 파일)
 - 고치면서 보기: `npm install` 후 `npm run dev`
 - 새로 묶기: `npm run build`
 - 로직 시험: `npm test`
@@ -43,6 +44,8 @@
 | 하차벨 | [Ambience City Bus 13](https://freesound.org/s/30470/) (목포) | tweeterdj | CC BY 3.0 |
 | 카드 찍는 소리 | [Sindang Station - Exit Gates and Refused Card](https://freesound.org/s/885708/) (서울 신당역) | kasparbossers | CC BY 4.0 |
 | 엔진, 문 | [Bus doors open-close](https://freesound.org/s/396811/) | Jedo | CC0 |
+
+프로그램(three.js)과 글꼴의 라이선스 전문은 `public/licenses.txt`에 있고, 공개 페이지에서도 열린다.
 
 CC BY 녹음은 이 작품을 남에게 보일 때도 출처를 함께 남겨야 한다. 시작 화면 아래에 적어 두었다.
 
